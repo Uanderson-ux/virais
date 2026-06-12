@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /area de membros/
+
+Sitemap: https://viraispack.netlify.app/sitemap.xml
